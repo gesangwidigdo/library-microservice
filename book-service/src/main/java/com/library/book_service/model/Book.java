@@ -22,7 +22,10 @@ public class Book {
     @Column(nullable = false)
     private String title;
     private String description;
-    private String author;
+
+    private Long authorId;
+    @Column(nullable = false)
+    private String authorName;
 
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;

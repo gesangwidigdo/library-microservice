@@ -1,4 +1,11 @@
 package com.library.book_service.dto;
 
-public record BookRequest(String isbn, String title, String description, String author) {
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record BookRequest(
+        @NotNull @NotBlank String isbn,
+        String title,
+        String description,
+        @NotNull Long authorId) {
 }

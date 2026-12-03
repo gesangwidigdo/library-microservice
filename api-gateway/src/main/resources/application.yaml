@@ -17,3 +17,10 @@ spring:
                 - Path=/book/**
               filters:
                 - StripPrefix=1
+
+            - id: author-service
+              uri: lb://author-service
+              predicates:
+                  - Path=/author/**
+              filters:
+                  - StripPrefix=1
