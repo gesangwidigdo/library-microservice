@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="auth-service" type="Application" factoryName="Application">
+    <envs>
+      <env name="DB_USERNAME" value="postgres" />
+      <env name="DB_PASSWORD" value="root" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.library.auth_service.AuthServiceApplication" />
+    <module name="auth-service" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/auth-service" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

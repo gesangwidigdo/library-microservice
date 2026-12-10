@@ -11,16 +11,9 @@ spring:
       server:
         webflux:
           routes:
-            - id: book-service
-              uri: lb://book-service
+            - id: catalogue-service
+              uri: lb://catalogue-service
               predicates:
-                - Path=/book/**
+                - Path=/catalogue/**
               filters:
                 - StripPrefix=1
-
-            - id: author-service
-              uri: lb://author-service
-              predicates:
-                  - Path=/author/**
-              filters:
-                  - StripPrefix=1
