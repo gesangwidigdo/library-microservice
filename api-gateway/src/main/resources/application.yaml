@@ -17,3 +17,17 @@ spring:
                 - Path=/catalogue/**
               filters:
                 - StripPrefix=1
+
+            - id: membership-service
+              uri: lb://membership-service
+              predicates:
+                  - Path=/membership/**
+              filters:
+                  - StripPrefix=1
+
+            - id: circulation-service
+              uri: lb://circulation-service
+              predicates:
+                  - Path=/circulation/**
+              filters:
+                  - StripPrefix=1

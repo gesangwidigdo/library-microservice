@@ -17,10 +17,12 @@ public class CopyServiceImpl
         extends BaseServiceImpl<Copy, CopyResponse, CopyRequest, Long>
         implements CopyService
 {
+    private final CopyRepository repo;
     private final BookRepository bookRepo;
     public CopyServiceImpl(CopyRepository repo, CopyMapper mapper, BookRepository bookRepo) {
         super(repo, mapper);
         this.bookRepo = bookRepo;
+        this.repo = repo;
     }
 
     @Override
